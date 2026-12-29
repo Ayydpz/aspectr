@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "aspect43",
+    "name": "Aspect 4:3",
+    "description": "Overrides the 3D world projection aspect ratio to 4:3 while keeping the hand, HUD, and menus native.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "authorList": ["example"]
+  }
+]
