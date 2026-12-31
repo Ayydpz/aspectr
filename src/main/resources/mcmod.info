@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "aspectr",
+    "name": "aspectr",
+    "description": "Overrides the 3D world projection aspect ratio to custom while keeping the hand, HUD, and menus native.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "authorList": ["Ayydpz"]
+  }
+]

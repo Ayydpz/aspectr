@@ -1,0 +1,16 @@
+# Aspectr
+
+A minecraft 1.8.9 mod built on Forge to adjust aspect ratio in game without changing system/monitor settings, also supports most clients with custom renderers such as OneClient with Celeritas and Cera.
+
+## Features
+
+- Only changes aspect ratio of the world. Mouse input and GUI isn't changed. 
+- The aspect ratio is changed in game only, no need to adjust system/monitor settings.
+- Press apostrophe(') on the keyboard to open a vanilla-like menu to adjust aspect ratio. It includes a slider to adjust the aspect ratio from 0.75 to 2.40.
+- There are presets in the menu. Preset values includes 4:3, 5:4, 1:1, and native. Native is what aspect ratio the computer/monitor originally set to.
+- All changes in config is saved. It won't reset when reopening Minecraft. 
+
+## Credits & License
+
+- Created by **Ayydpz**
+- Released under the **AGPL-3.0 License**
