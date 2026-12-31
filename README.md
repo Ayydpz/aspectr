@@ -10,6 +10,10 @@ A minecraft 1.8.9 mod built on Forge to adjust aspect ratio in game without chan
 - There are presets in the menu. Preset values includes 4:3, 5:4, 1:1, and native. Native is what aspect ratio the computer/monitor originally set to.
 - All changes in config is saved. It won't reset when reopening Minecraft. 
 
+## Notes
+
+- Java paths in build.gradle and gradle.properties needs to be changed after cloning.
+
 ## Credits & License
 
 - Created by **Ayydpz**
