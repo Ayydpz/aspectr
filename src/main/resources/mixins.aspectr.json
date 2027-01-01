@@ -1,7 +1,7 @@
 {
   "required": true,
   "minVersion": "0.7",
-  "package": "com.example.aspectr.mixin",
+  "package": "com.ayydpz.aspectr.mixin",
   "refmap": "aspectr-refmap.json",
   "compatibilityLevel": "JAVA_8",
   "injectors": {

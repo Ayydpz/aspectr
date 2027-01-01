@@ -1,6 +1,6 @@
-package com.example.aspectr.mixin;
+package com.ayydpz.aspectr.mixin;
 
-import com.example.aspectr.AspectrMod;
+import com.ayydpz.aspectr.AspectrMod;
 import java.nio.FloatBuffer;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.EntityRenderer;

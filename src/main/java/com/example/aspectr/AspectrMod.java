@@ -1,4 +1,4 @@
-package com.example.aspectr;
+package com.ayydpz.aspectr;
 
 import java.io.File;
 import net.minecraft.client.Minecraft;

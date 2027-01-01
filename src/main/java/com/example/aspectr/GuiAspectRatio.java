@@ -1,4 +1,4 @@
-package com.example.aspectr;
+package com.ayydpz.aspectr;
 
 import java.io.IOException;
 import java.util.Locale;
