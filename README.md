@@ -12,7 +12,8 @@ A minecraft mod to adjust aspect ratio in game without changing system/monitor s
 
 ## Notes
 
-- Java paths in build.gradle and gradle.properties needs to be changed after cloning.
+- For Forge 1.8.9: Java paths in build.gradle and gradle.properties needs to be changed after cloning.
+- Higher versions are in dev
 
 ## Credits & License
 
