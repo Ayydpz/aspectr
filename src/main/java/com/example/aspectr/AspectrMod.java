@@ -1,8 +1,10 @@
 package com.ayydpz.aspectr;
 
+import com.mojang.blaze3d.platform.Window;
 import net.fabricmc.api.ClientModInitializer;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
+import org.joml.Matrix4f;
 import org.lwjgl.glfw.GLFW;
 
 public class AspectrMod implements ClientModInitializer {
@@ -27,4 +29,21 @@ public class AspectrMod implements ClientModInitializer {
             }
         }
     }
+
+    public static void scaleProjection(Matrix4f matrix) {
+        Minecraft client = Minecraft.getInstance();
+        if (matrix == null || AspectrConfig.isNative() || client == null) {
+            return;
+        }
+
+        Window window = client.getWindow();
+        if (window == null || window.getHeight() <= 0) {
+            return;
+        }
+
+        float nativeRatio = (float) window.getWidth() / (float) window.getHeight();
+        float targetRatio = AspectrConfig.getAspectRatio();
+        matrix.m00(matrix.m00() * (nativeRatio / targetRatio));
+    }
+
 }
