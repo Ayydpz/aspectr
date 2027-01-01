@@ -1,6 +1,6 @@
 # Aspectr
 
-A minecraft 1.8.9 mod built on Forge to adjust aspect ratio in game without changing system/monitor settings, also supports most clients with custom renderers such as OneClient with Celeritas and Cera.
+A minecraft mod to adjust aspect ratio in game without changing system/monitor settings, also supports most clients with custom renderers such as OneClient with Celeritas and Cera.
 
 ## Features
 
