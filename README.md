@@ -1,6 +1,6 @@
 # Aspectr
 
-A minecraft mod to adjust aspect ratio in game without changing system/monitor settings, also supports most clients with custom renderers such as OneClient with Celeritas and Cera.
+A minecraft mod to adjust aspect ratio in game without changing system/monitor settings, also supports most clients or instances with custom renderers such as OneClient with Celeritas and Cera or the Sodium mod.
 
 ## Features
 
