@@ -12,8 +12,9 @@ A minecraft mod to adjust aspect ratio in game without changing system/monitor s
 
 ## Notes
 
+- Specific hardcoded shader FOV or effects that directly pulls the aspect ratio of the window will not be stretched.
 - For Forge 1.8.9: Java paths in build.gradle and gradle.properties needs to be changed after cloning.
-- Higher versions are in dev
+- Higher versions are in dev, they will be out in a few days.
 
 ## Credits & License
 
