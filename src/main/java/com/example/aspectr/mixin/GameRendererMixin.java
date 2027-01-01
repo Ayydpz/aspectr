@@ -10,21 +10,13 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(GameRenderer.class)
 public abstract class GameRendererMixin {
-    // 1.21 - 1.21.1 (remapped by Loom from the 1.21.1 compile classpath)
-    @Inject(method = "getProjectionMatrix(D)Lorg/joml/Matrix4f;", at = @At("RETURN"), require = 0)
-    private void aspectr$scaleDouble(double fov, CallbackInfoReturnable<Matrix4f> cir) {
+    @Inject(method = "getProjectionMatrix(F)Lorg/joml/Matrix4f;", at = @At("RETURN"))
+    private void aspectr$scaleProjection(float fov, CallbackInfoReturnable<Matrix4f> cir) {
         AspectrMod.scaleProjection(cir.getReturnValue());
     }
 
-    // 1.21.2 - 1.21.8 in exported JARs (Intermediary runtime namespace)
-    @Inject(method = "method_22973(F)Lorg/joml/Matrix4f;", at = @At("RETURN"), remap = false, require = 0)
-    private void aspectr$scaleFloatIntermediary(float fov, CallbackInfoReturnable<Matrix4f> cir) {
-        AspectrMod.scaleProjection(cir.getReturnValue());
-    }
-
-    // 1.21.2 - 1.21.8 in IDE runClient (Mojang named runtime namespace)
-    @Inject(method = "getProjectionMatrix(F)Lorg/joml/Matrix4f;", at = @At("RETURN"), remap = false, require = 0)
-    private void aspectr$scaleFloatNamed(float fov, CallbackInfoReturnable<Matrix4f> cir) {
+    @Inject(method = "getProjectionMatrixForCulling(F)Lorg/joml/Matrix4f;", at = @At("RETURN"))
+    private void aspectr$scaleWorldProjection(float fov, CallbackInfoReturnable<Matrix4f> cir) {
         AspectrMod.scaleProjection(cir.getReturnValue());
     }
 }

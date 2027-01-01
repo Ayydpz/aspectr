@@ -1,17 +1,24 @@
 package com.ayydpz.aspectr;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.platform.Window;
 import net.fabricmc.api.ClientModInitializer;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
+import net.minecraft.resources.Identifier;
 import org.joml.Matrix4f;
 import org.lwjgl.glfw.GLFW;
 
 public class AspectrMod implements ClientModInitializer {
+    public static final KeyMapping.Category CATEGORY = KeyMapping.Category.register(
+            Identifier.fromNamespaceAndPath("aspectr", "main")
+    );
+
     public static final KeyMapping OPEN_GUI_KEY = new KeyMapping(
             "Open Aspect Ratio Menu",
+            InputConstants.Type.KEYSYM,
             GLFW.GLFW_KEY_APOSTROPHE,
-            "Aspectr"
+            CATEGORY
     );
 
     @Override
@@ -45,5 +52,4 @@ public class AspectrMod implements ClientModInitializer {
         float targetRatio = AspectrConfig.getAspectRatio();
         matrix.m00(matrix.m00() * (nativeRatio / targetRatio));
     }
-
 }

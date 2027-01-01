@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import java.util.Arrays;
-import java.util.Map;
 
 @Mixin(Options.class)
 public abstract class OptionsMixin {
@@ -23,12 +22,6 @@ public abstract class OptionsMixin {
 
     @Inject(method = "load", at = @At("HEAD"))
     private void aspectr$registerKeyMapping(CallbackInfo ci) {
-        Map<String, Integer> sortOrder = KeyMappingAccessor.aspectr$getCategorySortOrder();
-        if (!sortOrder.containsKey("Aspectr")) {
-            int nextOrder = sortOrder.values().stream().mapToInt(Integer::intValue).max().orElse(0) + 1;
-            sortOrder.put("Aspectr", nextOrder);
-        }
-
         for (KeyMapping existing : this.keyMappings) {
             if (existing == AspectrMod.OPEN_GUI_KEY) {
                 return;
